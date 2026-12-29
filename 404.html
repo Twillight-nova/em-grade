@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>電磁気学演習の採点</title>
+    <style>
+      body {
+        margin: 2rem;
+        color: #222;
+        font-family: "Yu Gothic", "Hiragino Sans", sans-serif;
+        line-height: 1.6;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-Bx-18LhA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CQgfB10u.css">
+  </head>
+  <body>
+    <div id="root">
+      <p>画面を準備しています。</p>
+      <p id="file-hint">このファイルを直接開くと画面は出ません。同じフォルダの「開く」を実行してください。</p>
+    </div>
+    <script>
+      if (location.protocol !== "file:") {
+        var hint = document.getElementById("file-hint");
+        if (hint) hint.hidden = true;
+      }
+    </script>
+  </body>
+</html>
